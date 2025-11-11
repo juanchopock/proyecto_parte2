@@ -1,0 +1,18 @@
+def catalogo_fertilizante():
+    print("/////////////////elije tu fertilizante//////////////")
+    print("seleccione 1 para este producto")
+    print("Nombre: Popis")
+    print("Precio: $70")
+    print("Registro ICA: 34324dsfsf")
+    print("Frecuencia de aplicación: Si, como quieras")
+    print("Última aplicación: Hace un minuto")
+    print("/////////////////////////////////////////////")
+    print("seleccione 2 para este producto")
+    print("Nombre: Vómito de ballena")
+    print("Precio: $90")
+    print("Registro ICA: 000ass")
+    print("Frecuencia de aplicación: Siempre para ti")
+    print("Última aplicación: Cada vez que me ven")
+    print("*****************************")
+    print("presiona 3 si no quieres ningun antibiotico")
+
